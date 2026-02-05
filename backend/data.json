@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "age": 30,
+    "city": "New York"
+  },
+  {
+    "id": 1,
+    "name": "John Doe",
+    "age": 30,
+    "city": "New York"
+  },
+  {
+    "id": 2,
+    "name": "Maya Doe",
+    "age": 30,
+    "city": "New York"
+  },
+  {
+    "id": 5,
+    "name": "keshav sharma",
+    "age": 45,
+    "city": "Siyana"
+  }
+]
